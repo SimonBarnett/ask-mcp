@@ -1,7 +1,25 @@
 {
   "name": "ask-mcp-catalog",
   "private": true,
+  "type": "module",
   "scripts": {
-    "build": "echo ask-mcp catalog"
+    "sync-skills": "node scripts/sync-skills.cjs",
+    "dev": "npm run sync-skills && next dev",
+    "build": "npm run sync-skills && next build",
+    "start": "next start"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "next": "^14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.10",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.6.2"
   }
 }
