@@ -1,10 +1,21 @@
 version: 1
-frontend:
-  phases:
-    build:
-      commands:
-        - echo ask-mcp
-  artifacts:
-    baseDirectory: apps/mcp-catalog
-    files:
-      - '**/*'
+applications:
+  - appRoot: apps/mcp-catalog
+    frontend:
+      phases:
+        preBuild:
+          commands:
+            - nvm use 20
+            - node -v
+            - npm ci --include=dev --no-audit --fund=false
+        build:
+          commands:
+            - npm run build
+            - rm -rf .next/cache
+      artifacts:
+        baseDirectory: .next
+        files:
+          - "**/*"
+      cache:
+        paths:
+          - node_modules/**/*
