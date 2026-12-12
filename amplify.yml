@@ -1,0 +1,10 @@
+version: 1
+frontend:
+  phases:
+    build:
+      commands:
+        - echo ask-mcp
+  artifacts:
+    baseDirectory: apps/mcp-catalog
+    files:
+      - '**/*'

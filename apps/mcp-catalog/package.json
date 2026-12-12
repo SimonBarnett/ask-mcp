@@ -1,0 +1,7 @@
+{
+  "name": "ask-mcp-catalog",
+  "private": true,
+  "scripts": {
+    "build": "echo ask-mcp catalog"
+  }
+}

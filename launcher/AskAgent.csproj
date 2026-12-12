@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>AskAgent</RootNamespace>
+    <AssemblyName>AskAgent</AssemblyName>
+    <ApplicationIcon>ask.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="ask.ico" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
